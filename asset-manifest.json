@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/eat-n-split/static/css/main.29b5e6da.css",
+    "main.js": "/eat-n-split/static/js/main.0b2375e4.js",
+    "index.html": "/eat-n-split/index.html",
+    "main.29b5e6da.css.map": "/eat-n-split/static/css/main.29b5e6da.css.map",
+    "main.0b2375e4.js.map": "/eat-n-split/static/js/main.0b2375e4.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.29b5e6da.css",
+    "static/js/main.0b2375e4.js"
+  ]
+}
